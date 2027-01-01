@@ -1,15 +1,19 @@
 # riscfetch
 
+[English](README.md) | [中文](README.zh-CN.md) | [日本語](README.ja.md)
+
 [![CI](https://github.com/kako-jun/riscfetch/actions/workflows/ci.yml/badge.svg)](https://github.com/kako-jun/riscfetch/actions/workflows/ci.yml)
 [![Crates.io](https://img.shields.io/crates/v/riscfetch.svg)](https://crates.io/crates/riscfetch)
 [![docs.rs](https://img.shields.io/docsrs/riscfetch-core)](https://docs.rs/riscfetch-core)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-[English](README.md) | [中文](README.zh-CN.md) | [日本語](README.ja.md)
-
 <p>
   <a href="https://nostalgic.llll-ll.com"><img src="https://api.nostalgic.llll-ll.com/visit?action=increment&id=github-b8f88dac&format=image&theme=github" alt="Visitors" align="middle"></a>
   <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-b8f88dac&format=image" alt="Welcome" align="middle"></a>
+</p>
+
+<p>
+  <a href="https://idle-agent-hub.llll-ll.com/"><img src="https://idle-agent-hub.llll-ll.com/badge/navy.webp" width="160" alt="Spare tokens? (idle-agent-hub)"></a>
 </p>
 
 System information tool for RISC-V. Displays ISA extensions, hart count, hardware IDs, and more.
@@ -149,6 +153,13 @@ riscfetch shows RISC-V specific info. Use with fastfetch for full system details
 fastfetch && riscfetch -r
 ```
 
+## Documentation
+
+- [CLI specification](crates/riscfetch-cli/SPEC.md)
+- [riscfetch-core](crates/riscfetch-core/README.md)
+- [Core specification](crates/riscfetch-core/SPEC.md)
+- [Changelog](CHANGELOG.md)
+
 ## Contributing
 
 Issues and pull requests are welcome!
@@ -157,6 +168,8 @@ Issues and pull requests are welcome!
 - Feature requests
 - Support for new RISC-V boards
 - Documentation improvements
+
+Contributions are under the MIT License.
 
 ### Testing Help Wanted
 
@@ -168,6 +181,15 @@ We have limited hardware for testing. If you can test on any of the following, p
 
 Even "it works" reports are valuable! Please open an issue with your `/proc/cpuinfo` and riscfetch output.
 
+## Author
+
+kako-jun
+
+- https://llll-ll.com
+- https://github.com/kako-jun
+
 ## License
 
-MIT
+[MIT](LICENSE)
+
+Third-party materials (code, fonts, images, data) remain under their own licenses.

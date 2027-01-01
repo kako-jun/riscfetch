@@ -1,15 +1,19 @@
 # riscfetch
 
+[English](README.md) | [中文](README.zh-CN.md) | [日本語](README.ja.md)
+
 [![CI](https://github.com/kako-jun/riscfetch/actions/workflows/ci.yml/badge.svg)](https://github.com/kako-jun/riscfetch/actions/workflows/ci.yml)
 [![Crates.io](https://img.shields.io/crates/v/riscfetch.svg)](https://crates.io/crates/riscfetch)
 [![docs.rs](https://img.shields.io/docsrs/riscfetch-core)](https://docs.rs/riscfetch-core)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-[English](README.md) | [中文](README.zh-CN.md) | [日本語](README.ja.md)
-
 <p>
   <a href="https://nostalgic.llll-ll.com"><img src="https://api.nostalgic.llll-ll.com/visit?action=increment&id=github-b8f88dac&format=image&theme=github" alt="Visitors" align="middle"></a>
   <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-b8f88dac&format=image" alt="Welcome" align="middle"></a>
+</p>
+
+<p>
+  <a href="https://idle-agent-hub.llll-ll.com/"><img src="https://idle-agent-hub.llll-ll.com/badge/navy.webp" width="160" alt="Spare tokens? (idle-agent-hub)"></a>
 </p>
 
 RISC-V 系统信息工具。显示 ISA 扩展、hart 数量、硬件 ID 等信息。
@@ -149,6 +153,13 @@ riscfetch 显示 RISC-V 特定信息。配合 fastfetch 使用可获取完整系
 fastfetch && riscfetch -r
 ```
 
+## 文档
+
+- [CLI 规格](crates/riscfetch-cli/SPEC.md)
+- [riscfetch-core](crates/riscfetch-core/README.md)
+- [核心规格](crates/riscfetch-core/SPEC.md)
+- [更新日志](CHANGELOG.md)
+
 ## 贡献
 
 欢迎提交 Issue 和 Pull Request！
@@ -157,6 +168,8 @@ fastfetch && riscfetch -r
 - 功能请求
 - 新 RISC-V 开发板支持
 - 文档改进
+
+贡献内容按 MIT License 提供。
 
 ### 需要测试帮助
 
@@ -168,6 +181,15 @@ fastfetch && riscfetch -r
 
 即使是"正常工作"的报告也很有价值！请提交 Issue 并附上您的 `/proc/cpuinfo` 和 riscfetch 输出。
 
+## 作者
+
+kako-jun
+
+- https://llll-ll.com
+- https://github.com/kako-jun
+
 ## 许可证
 
-MIT
+[MIT](LICENSE)
+
+第三方素材（代码、字体、图片、数据）仍适用其各自的许可证。

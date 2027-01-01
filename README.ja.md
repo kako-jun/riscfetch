@@ -1,15 +1,19 @@
 # riscfetch
 
+[English](README.md) | [中文](README.zh-CN.md) | [日本語](README.ja.md)
+
 [![CI](https://github.com/kako-jun/riscfetch/actions/workflows/ci.yml/badge.svg)](https://github.com/kako-jun/riscfetch/actions/workflows/ci.yml)
 [![Crates.io](https://img.shields.io/crates/v/riscfetch.svg)](https://crates.io/crates/riscfetch)
 [![docs.rs](https://img.shields.io/docsrs/riscfetch-core)](https://docs.rs/riscfetch-core)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-[English](README.md) | [中文](README.zh-CN.md) | [日本語](README.ja.md)
-
 <p>
   <a href="https://nostalgic.llll-ll.com"><img src="https://api.nostalgic.llll-ll.com/visit?action=increment&id=github-b8f88dac&format=image&theme=github" alt="Visitors" align="middle"></a>
   <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-b8f88dac&format=image" alt="Welcome" align="middle"></a>
+</p>
+
+<p>
+  <a href="https://idle-agent-hub.llll-ll.com/"><img src="https://idle-agent-hub.llll-ll.com/badge/navy.webp" width="160" alt="Spare tokens? (idle-agent-hub)"></a>
 </p>
 
 RISC-V システム情報ツール。ISA 拡張、hart 数、ハードウェア ID などを表示します。
@@ -149,6 +153,13 @@ riscfetch は RISC-V 固有の情報を表示します。完全なシステム�
 fastfetch && riscfetch -r
 ```
 
+## ドキュメント
+
+- [CLI 仕様](crates/riscfetch-cli/SPEC.md)
+- [riscfetch-core](crates/riscfetch-core/README.md)
+- [コア仕様](crates/riscfetch-core/SPEC.md)
+- [変更履歴](CHANGELOG.md)
+
 ## コントリビューション
 
 Issue や Pull Request を歓迎します！
@@ -157,6 +168,8 @@ Issue や Pull Request を歓迎します！
 - 機能リクエスト
 - 新しい RISC-V ボードのサポート
 - ドキュメントの改善
+
+コントリビューションは MIT License の下で提供されます。
 
 ### テスト協力募集
 
@@ -168,6 +181,15 @@ Issue や Pull Request を歓迎します！
 
 「動きました」という報告だけでも価値があります！Issue で `/proc/cpuinfo` と riscfetch の出力を共有してください。
 
+## 作者
+
+kako-jun
+
+- https://llll-ll.com
+- https://github.com/kako-jun
+
 ## ライセンス
 
-MIT
+[MIT](LICENSE)
+
+第三者の素材（コード・フォント・画像・データ）には、それぞれのライセンスが適用されます。
