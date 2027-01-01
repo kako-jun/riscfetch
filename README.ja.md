@@ -7,6 +7,11 @@
 
 [English](README.md) | [中文](README.zh-CN.md) | [日本語](README.ja.md)
 
+<p>
+  <a href="https://nostalgic.llll-ll.com"><img src="https://api.nostalgic.llll-ll.com/visit?action=increment&id=github-b8f88dac&format=image&theme=github" alt="Visitors" align="middle"></a>
+  <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-e4433ee0&format=image" alt="Welcome" align="middle"></a>
+</p>
+
 RISC-V システム情報ツール。ISA 拡張、hart 数、ハードウェア ID などを表示します。
 
 **RISC-V 専用。** 他のアーキテクチャでは終了します。
