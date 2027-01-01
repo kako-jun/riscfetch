@@ -9,7 +9,7 @@
 
 <p>
   <a href="https://nostalgic.llll-ll.com"><img src="https://api.nostalgic.llll-ll.com/visit?action=increment&id=github-b8f88dac&format=image&theme=github" alt="Visitors" align="middle"></a>
-  <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-dc51d7dc&format=image" alt="Welcome" align="middle"></a>
+  <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-b8f88dac&format=image" alt="Welcome" align="middle"></a>
 </p>
 
 RISC-V 系统信息工具。显示 ISA 扩展、hart 数量、硬件 ID 等信息。
